@@ -6,12 +6,12 @@ To solve this issue, I have created this utility. After selecting the locator, y
 
 See the screen shot below. 
 
-![](http://binaryclips.com/wp-content/uploads/2015/06/Final.png)
+![](http://binaryclips.com/wp-content/uploads/2015/06/Final-1024x565.png)
 
 You can also try different scripts right from this utility. 
 
 see the second tab "Test your Script"
 
-![](http://binaryclips.com/wp-content/uploads/2015/06/Final2.png)
+![](http://binaryclips.com/wp-content/uploads/2015/06/Final2-1024x565.png)
 
 
